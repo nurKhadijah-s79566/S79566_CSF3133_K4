@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+    <link rel="stylesheet" href="lab7_ExerA.css">
+    <script src="lab7_ExerA.js" defer></script>
+</head>
+
+<!--ERROR--
+1. (line 8): .banned used position: static
+2. (line 12): banner text background-color: rgb 
+3. (line 39): using slides while in HTML is slide
+4. (line 45): slideshow used slides[slideIndex]
+5. (line 46): setTimeout(showSlides(),3000)
+6. (line 51): wrong calling for document.getElementById("Join")
+7. (line 54): use width without % unit for progress -->
+
+<body>
+    <!-- Side Navigation -->
+    <nav class="side-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#slideshow">Activities</a>
+        <a href="#registration">Register</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <main class="page-content">
+        <!-- Banner Section -->
+        <header class="banner" id="home">
+            <img src="banner.jpg"
+                 alt="Students cleaning a beach">
+
+            <div class="banner-text">
+                <h1>EcoKampus Volunteer Day</h1>
+                <p>
+                    Small actions, cleaner campuses
+                    and healthier oceans.
+                </p>
+            </div>
+        </header>
+
+        <!-- Slideshow Section -->
+        <section class="section" id="slideshow">
+            <h2>Our Volunteer Activities</h2>
+            <p>
+                Take a look at some activities
+                organised by EcoKampus.
+            </p>
+
+            <div class="slideshow"
+                 aria-label="Volunteer activity slideshow">
+                <div class="slide">
+                    <img src="photo1.jpg"
+                         alt="Volunteers taking part in a beach clean-up">
+                    <p class="slide-caption">
+                        Beach clean-up
+                    </p>
+                </div>
+
+                <div class="slide">
+                    <img src="photo2.jpg"
+                         alt="Students planting young trees">
+                    <p class="slide-caption">
+                        Tree planting
+                    </p>
+                </div>
+
+                <div class="slide">
+                    <img src="photo3.jpg"
+                         alt="A recycling awareness booth">
+                    <p class="slide-caption">
+                        Recycling awareness booth
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Registration Progress Section -->
+        <section class="section" id="registration">
+            <h2>Volunteer Registration Progress</h2>
+<p id="progress-text" aria-live="polite">
+                0% registered
+            </p>
+
+            <div class="progress-container"
+                 role="progressbar"
+                 aria-label="Volunteer registration progress"
+                 aria-valuemin="0"
+                 aria-valuemax="100"
+                 aria-valuenow="0"
+                 id="progress-track">
+
+                <div class="progress-bar" id="bar"></div>
+
+            </div>
+
+            <p id="registration-message" aria-live="polite">
+                Help us reach our volunteer target!
+            </p>
+
+            <div class="button-row">
+                <button type="button" id="join">
+                    Join as Volunteer (+10%)
+                </button>
+                <button type="button" id="reset">
+                    Reset
+                </button>
+
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="section" id="faq">
+
+            <h2>Frequently Asked Questions</h2>
+            <button type="button"
+                    class="collapsible"
+                    aria-expanded="false">
+                Who can join?
+            </button>
+
+            <div class="content">
+                <p>
+                    All UMT students are welcome to
+                    participate in the volunteer activities.
+                </p>
+            </div>
+
+            <button type="button"
+                    class="collapsible"
+                    aria-expanded="false">
+                What should I bring?
+            </button>
+
+            <div class="content">
+                <p>
+                    Bring a reusable water bottle,
+                    comfortable clothing, a hat
+                    and personal necessities.
+                </p>
+            </div>
+
+            <button type="button"
+                    class="collapsible"
+                    aria-expanded="false">
+                Do I need previous experience?
+            </button>
+
+            <div class="content">
+                <p>
+                    No previous experience is required.
+                    The organising team will provide instructions.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>
+                &copy; 2026 EcoKampus Volunteer Day | UMT
+            </p>
+        </footer>
+    </main>
+
+</body>
+</html>
