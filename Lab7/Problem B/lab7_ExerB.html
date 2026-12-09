@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club Membership</title>
+
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+
+    <!-- Vertical Side Navigation -->
+    <nav class="sidebar">
+        <h2>KampusFit</h2>
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <!-- Main Page Content -->
+    <main>
+
+        <!-- Banner with Transparent Text Overlay -->
+        <header class="banner">
+            <div class="banner-overlay">
+                <h1>KampusFit Club</h1>
+                <p>Stronger Together, Healthier Forever!</p>
+            </div>
+        </header>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <h2>About KampusFit</h2>
+            <p>
+                KampusFit Club is a student fitness club that
+                encourages students to stay active, healthy
+                and confident through exciting physical
+                activities and group workouts.
+            </p>
+
+            <p>
+                Join us to improve your fitness, develop
+                healthy habits and make new friends!
+            </p>
+        </section>
+
+        <!-- Coach Profile Section -->
+        <section id="coach" class="section">
+            <h2>Meet Our Coach</h2>
+            <div class="profile-card">
+                <!-- Coach Image -->
+                <img
+                    src="coach.jpg"
+                    alt="Fitness Coach"
+                    class="coach-image"
+                >
+                <h3>Alex</h3>
+                <p class="coach-title">
+                    Professional Fitness Coach
+                </p>
+
+                <p>
+                    Alex is a passionate fitness coach who
+                    helps students achieve their fitness goals
+                    through effective training and motivation.
+                </p>
+
+                <!-- Social Media Links -->
+                <div class="social-links">
+                    <a href="https://www.facebook.com/"
+                       target="_blank" rel="noopener noreferrer">
+                        Facebook
+                    </a>
+
+                    <a href="https://www.instagram.com/"
+                       target="_blank" rel="noopener noreferrer">
+                        Instagram
+                    </a>
+
+                    <a href="https://www.linkedin.com/"
+                       target="_blank" rel="noopener noreferrer">
+                        LinkedIn
+                    </a>
+                </div>
+
+                <!-- Contact Button -->
+                <a href="mailto:coach@kampusfit.com"
+                   class="contact-button">
+                    Contact
+                </a>
+
+            </div>
+        </section>
+
+        <!-- Join Section with Background Image -->
+        <section id="join" class="section">
+
+            <div class="form-container">
+
+                <h2>Join KampusFit Today!</h2>
+
+                <p>Complete the form to become our member.</p>
+
+                <!-- Registration Progress Bar -->
+                <div class="progress-info">
+                    Registration Progress:
+                    <span id="percentage">0%</span>
+                </div>
+
+                <div class="progress-container">
+                    <div id="progress-bar"
+                         class="progress-bar">
+                    </div>
+                </div>
+
+                <!-- Completion Message -->
+                <p id="progress-message" aria-live="polite"></p>
+
+                <!-- Membership Registration Form -->
+                <form id="membership-form">
+<!-- Name Field -->
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name"
+                        placeholder="Enter your full name" required>
+                    <small class="error" id="nameError"></small>
+
+                    <!-- Email Field -->
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email"
+                        placeholder="Enter your email" required>
+                    <small class= "error" id="emailError"></small>
+
+                    <!-- Phone Number Field -->
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone"
+                        placeholder="Enter your phone number" required> 
+                     <small class="error" id="phoneError"></small>
+
+                    <!-- Preferred Activity -->
+                    <label for="activity">Preferred Activity</label>
+                    <select id="activity" name="activity" required>
+                        <option value="">Select an activity</option>
+                        <option value="Gym Workout">Gym Workout</option>
+                        <option value="Yoga">Yoga</option>
+                        <option value="Zumba">Zumba</option>
+                        <option value="Running">Running</option>
+                    </select>
+                    <small class="error" id="activityError"></small>
+
+                    <!-- Submit Button -->
+                    <button type="submit" id="submit-button">
+                        Submit Registration
+                    </button>
+
+                </form>
+
+                <!-- Form Submission Message -->
+                <p id="submit-message" aria-live="polite"></p>
+
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2026 KampusFit Club. All Rights Reserved.</p>
+        </footer>
+
+    </main>
+
+    <!-- Link to external JavaScript -->
+    <script src="lab7_ExerB.js"></script>
+
+</body>
+</html>
