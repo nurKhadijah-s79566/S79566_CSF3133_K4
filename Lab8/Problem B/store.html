@@ -5,7 +5,7 @@
 <head>
     <meta charset="UTF-8">
 
-    <!-- Responsive viewport -->
+    <!-- Responsive Viewport -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>TechZone Gadget Store</title>
@@ -25,61 +25,6 @@
 
 <body>
 
-<!--
-=========================================
-ERROR IDENTIFICATION LIST
-=========================================
-
-Error 1 (store.html, Line 6):
-rel="stylesheets" should be rel="stylesheet".
-
-Error 2 (store.html, Line 8):
-Bootstrap CSS CDN filename .min.cs should be .min.css.
-
-Error 3 (store.html, Lines 6-9):
-The custom CSS was loaded before Bootstrap CSS.
-Bootstrap CSS should be loaded first, followed by custom CSS.
-
-Error 4 (store.html, Line 9):
-Bootstrap JavaScript was loaded in the head without defer.
-It should be moved to the bottom of the body.
-
-Error 5 (store.html, Line 12):
-Missing navbar-expand-lg class for responsive horizontal navigation.
-
-Error 6 (store.html, Lines 14-15):
-data-toggle and data-target are Bootstrap 4 attributes.
-Bootstrap 5 requires data-bs-toggle and data-bs-target.
-
-Error 7 (store.html, Line 26):
-The row was not placed inside a Bootstrap container.
-
-Error 8 (store.html, Line 27):
-col-md-13 is invalid. Bootstrap grid columns have a maximum of 12.
-
-Error 9 (store.html, Line 30):
-Hero image was missing img-fluid and alt attributes.
-
-Error 10 (store.html, Lines 41, 50 and 59):
-btn-primary-btn is an incorrect class.
-The correct Bootstrap class is btn btn-primary.
-
-Error 11 (store.html, Line 68):
-form-controls is incorrect. The correct class is form-control.
-
-Error 12 (store.html, Line 72):
-Email input should use type="email" instead of type="text".
-
-Error 13 (store.html, Part 2):
-The original page lacked proper header and main semantic elements.
-
-Error 14 (store.html, Part 2):
-The original product cards did not include product pictures.
-
-Error 15 (store.html, Part 2):
-The original page did not include a cart counter badge,
-shopping cart modal or toast notification.
--->
 
 <!-- =====================================
      NAVIGATION BAR
@@ -91,12 +36,12 @@ shopping cart modal or toast notification.
 
         <!-- Website Brand -->
         <a class="navbar-brand fw-bold" href="#home">
-            <span class="brand-icon">&#128187;</span>
+            <span aria-hidden="true">&#128187;</span>
             TechZone
         </a>
 
 
-        <!-- Shopping Cart -->
+        <!-- Shopping Cart Button -->
         <button class="btn cart-button order-lg-3 ms-auto ms-lg-3"
                 type="button"
                 data-bs-toggle="modal"
@@ -187,12 +132,22 @@ shopping cart modal or toast notification.
             </div>
 
 
-            <!-- Hero Image -->
+            <!-- CSS Laptop Illustration -->
             <div class="col-md-5 text-center">
 
-                <img src="assets/images/hero.jpg"
-                     class="img-fluid hero-image"
-                     alt="Laptop and technology gadgets">
+                <div class="hero-illustration"
+                     role="img"
+                     aria-label="Decorative laptop illustration">
+
+                    <div class="hero-circle"></div>
+
+                    <div class="laptop-screen">
+                        <div class="laptop-inner-screen"></div>
+                    </div>
+
+                    <div class="laptop-base"></div>
+
+                </div>
 
             </div>
 
@@ -239,15 +194,16 @@ shopping cart modal or toast notification.
 
                 <div class="card h-100">
 
-                    <img src="assets/images/mouse.jpg"
-                         class="card-img-top product-image"
-                         alt="Wireless computer mouse">
+                    <!-- Purple Gradient Product Block -->
+                    <div class="product-visual mouse-visual"
+                         aria-hidden="true">
+                    </div>
 
                     <div class="card-body d-flex flex-column">
 
-                        <h5 class="card-title">
+                        <h3 class="card-title fs-5">
                             Wireless Mouse
-                        </h5>
+                        </h3>
 
                         <p class="card-text">
                             Silent clicks, 18-month battery.
@@ -279,15 +235,16 @@ shopping cart modal or toast notification.
 
                 <div class="card h-100">
 
-                    <img src="assets/images/hub.jpg"
-                         class="card-img-top product-image"
-                         alt="USB-C multiport hub">
+                    <!-- Orange and Purple Gradient Product Block -->
+                    <div class="product-visual hub-visual"
+                         aria-hidden="true">
+                    </div>
 
                     <div class="card-body d-flex flex-column">
 
-                        <h5 class="card-title">
+                        <h3 class="card-title fs-5">
                             USB-C Hub
-                        </h5>
+                        </h3>
 
                         <p class="card-text">
                             7 ports, HDMI and card reader.
@@ -319,15 +276,16 @@ shopping cart modal or toast notification.
 
                 <div class="card h-100">
 
-                    <img src="assets/images/stand.jpg"
-                         class="card-img-top product-image"
-                         alt="Adjustable aluminium laptop stand">
+                    <!-- Blue and Purple Gradient Product Block -->
+                    <div class="product-visual stand-visual"
+                         aria-hidden="true">
+                    </div>
 
                     <div class="card-body d-flex flex-column">
 
-                        <h5 class="card-title">
+                        <h3 class="card-title fs-5">
                             Laptop Stand
-                        </h5>
+                        </h3>
 
                         <p class="card-text">
                             Aluminium, folds flat, 6 heights.
@@ -433,6 +391,7 @@ shopping cart modal or toast notification.
 <div class="modal fade"
      id="cartModal"
      tabindex="-1"
+     role="dialog"
      aria-labelledby="cartModalLabel"
      aria-hidden="true">
 
@@ -444,9 +403,9 @@ shopping cart modal or toast notification.
             <!-- Modal Header -->
             <div class="modal-header">
 
-                <h5 class="modal-title" id="cartModalLabel">
+                <h2 class="modal-title fs-5" id="cartModalLabel">
                     Shopping Cart
-                </h5>
+                </h2>
 
                 <button type="button"
                         class="btn-close"
@@ -468,10 +427,10 @@ shopping cart modal or toast notification.
 
                 </ul>
 
-                <h5 class="text-end">
+                <h3 class="text-end fs-5">
                     Total: RM
                     <span id="cartTotal">0.00</span>
-                </h5>
+                </h3>
 
             </div>
 
