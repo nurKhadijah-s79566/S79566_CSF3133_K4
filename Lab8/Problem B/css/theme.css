@@ -1,0 +1,538 @@
+
+/* ========================================
+   1. ROOT COLOUR VARIABLES
+======================================== */
+
+:root {
+    --brand: #6D28D9;
+    --brand-dark: #4C1D95;
+    --brand-accent: #FBBF24;
+    --brand-light: #F5F3FF;
+
+   --header-color: #6D28D9;
+   --navbar-color: #4C1D95;
+
+    --bs-primary: #6D28D9;
+    --bs-body-color: #272343;
+    --bs-body-font-family: Arial, sans-serif;
+}
+
+
+/* ========================================
+   2. GENERAL PAGE STYLING
+======================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #FFFFFF;
+    color: var(--bs-body-color);
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 0;
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: 'Poppins', Arial, sans-serif;
+    font-weight: 700;
+}
+
+h2 {
+    color: #272343;
+    margin-bottom: 15px;
+}
+
+p {
+    line-height: 1.6;
+}
+
+
+/* ========================================
+   3. NAVIGATION BAR
+======================================== */
+
+.navbar {
+    display: flex;
+    background-color: var(--navbar-color) !important;
+    background-image: none !important;
+    padding: 12px 20px;
+    width: 100%;
+    min-height: 60px;
+    position: relative;
+    z-index: 1030;
+    visibility: visible;
+    opacity: 1;
+}
+
+.navbar-brand {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #FFFFFF !important;
+    text-decoration: none;
+}
+
+.navbar-brand:hover {
+    color: var(--brand-accent) !important;
+}
+
+.navbar-nav {
+    display: flex;
+    align-items: center;
+}
+
+.navbar-nav .nav-link {
+    color: #FFFFFF !important;
+    padding: 10px 12px;
+    font-size: 0.9rem;
+    text-decoration: none;
+    opacity: 1;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--brand-accent) !important;
+}
+
+.navbar-nav .nav-link.active {
+    color: var(--brand-accent) !important;
+    border-bottom: 2px solid var(--brand-accent);
+}
+
+.navbar-toggler {
+    border: 1px solid #FFFFFF !important;
+}
+
+.navbar-toggler:focus {
+    box-shadow: 0 0 0 0.2rem rgba(251, 191, 36, 0.4);
+}
+
+.navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+.navbar-collapse {
+    visibility: visible;
+}
+
+
+/* ========================================
+   4. CART BUTTON
+======================================== */
+
+.cart-button {
+    background-color: var(--brand-accent);
+    color: #3B1D75;
+    font-weight: bold;
+    border: none;
+    padding: 7px 15px;
+    border-radius: 5px;
+}
+
+.cart-button:hover {
+    background-color: #FDE68A;
+    color: #3B1D75;
+}
+
+
+/* ========================================
+   5. HERO / HEADER SECTION
+======================================== */
+
+.hero-header {
+    background-color: var(--header-color);
+    background-image: none;
+    min-height: 400px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #FFFFFF !important;
+    text-align: center;
+    padding: 60px 20px;
+
+    position: relative;
+    z-index: 1;
+    visibility: visible;
+    opacity: 1;
+}
+
+.hero-header h1 {
+    color: #FFFFFF !important;
+    font-size: 2.5rem;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4);
+}
+
+.hero-header p {
+    color: #F0FDFF !important;
+    font-size: 1.1rem;
+    margin: 15px 0 25px;
+}
+
+
+/* ========================================
+   6. HERO BUTTON
+======================================== */
+
+.hero-button {
+    background-color: var(--brand-accent);
+    color: #3B1D75;
+    font-weight: bold;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hero-button:hover {
+    background-color: #FDE68A;
+    color: #3B1D75;
+}
+
+
+/* ========================================
+   7. PRODUCT SECTION
+======================================== */
+
+.product-section {
+    padding-top: 45px;
+    padding-bottom: 55px;
+    background-color: #FFFFFF;
+}
+
+.product-section h2 {
+    color: #272343;
+    text-decoration: underline;
+    text-decoration-color: var(--brand-accent);
+    text-underline-offset: 8px;
+}
+
+.card {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: 1px solid #E9E5F2;
+    overflow: hidden;
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+
+    background-color: #FFFFFF;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 6px 14px rgba(76, 29, 149, 0.18);
+}
+
+.product-image {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.card-title {
+    color: #272343;
+    font-size: 1.1rem;
+}
+
+.card-text {
+    color: #666666;
+    font-size: 0.9rem;
+}
+
+.product-price {
+    color: var(--brand);
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+
+/* ========================================
+   8. PRODUCT BUTTONS
+======================================== */
+
+.btn-primary {
+    background-color: var(--brand-accent);
+    border-color: var(--brand-accent);
+    color: #3B1D75;
+
+    font-weight: bold;
+    padding: 9px 18px;
+}
+
+.btn-primary:hover {
+    background-color: #E5A900;
+    border-color: #E5A900;
+    color: #3B1D75;
+}
+
+.btn-primary:focus {
+    box-shadow: 0 0 0 0.2rem rgba(251, 191, 36, 0.35);
+}
+
+
+/* ========================================
+   9. CONTACT SECTION
+======================================== */
+
+.contact-section {
+    background-color: var(--brand-light);
+    padding: 40px;
+    margin-bottom: 0;
+    border-radius: 0;
+}
+
+.contact-section h2 {
+    color: #272343;
+}
+
+.form-label {
+    color: var(--brand-dark);
+    font-weight: bold;
+}
+
+.form-control {
+    padding: 11px;
+    border: 1px solid #D8CBEF;
+}
+
+.form-control:focus {
+    border-color: var(--brand);
+    box-shadow: 0 0 0 0.2rem rgba(109, 40, 217, 0.15);
+}
+
+
+/* ========================================
+   10. SHOPPING CART MODAL
+======================================== */
+
+.modal-header {
+    background-color: var(--brand);
+    color: #FFFFFF;
+}
+
+.modal-header .modal-title {
+    color: #FFFFFF;
+}
+
+.modal-body {
+    background-color: #FFFFFF;
+}
+
+.modal-body h5 {
+    color: var(--brand-dark);
+}
+
+
+/* ========================================
+   11. TOAST NOTIFICATION
+======================================== */
+
+.toast {
+    border-left: 5px solid var(--brand-accent);
+}
+
+.toast-header strong {
+    color: var(--brand);
+}
+
+
+/* ========================================
+   12. FOOTER
+======================================== */
+
+footer {
+    background-color: var(--brand-dark);
+    color: #FFFFFF;
+    text-align: center;
+    padding: 22px 20px;
+}
+
+footer p {
+    color: #FFFFFF;
+    margin: 5px 0;
+}
+
+
+/* ========================================
+   13. HERO LAPTOP ILLUSTRATION
+======================================== */
+
+.hero-illustration {
+    position: relative;
+    background-color: #21104F;
+    width: 100%;
+    max-width: 320px;
+    height: 220px;
+    margin: 0 auto;
+    border-radius: 8px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-circle {
+    position: absolute;
+    width: 23px;
+    height: 23px;
+    background-color: #FBBF24;
+    border-radius: 50%;
+    top: 28px;
+    right: 28px;
+}
+
+.laptop-screen {
+    width: 52%;
+    height: 48%;
+    background-color: #7C3AED;
+    border: 7px solid #6D28D9;
+    border-radius: 5px;
+    padding: 8px;
+    position: relative;
+    z-index: 1;
+}
+
+.laptop-inner-screen {
+    width: 100%;
+    height: 100%;
+    background-color: #C4B5FD;
+    border-radius: 2px;
+}
+
+.laptop-base {
+    position: absolute;
+    width: 65%;
+    height: 7px;
+    background-color: #FFFFFF;
+    bottom: 35px;
+    border-radius: 5px;
+}
+
+
+/* ========================================
+   14. PRODUCT GRADIENT BLOCKS
+======================================== */
+
+.product-visual {
+    width: 100%;
+    height: 160px;
+}
+
+/* Wireless Mouse - Purple Gradient */
+
+.mouse-visual {
+    background: linear-gradient(
+        135deg,
+        #C4B5FD,
+        #A855F7,
+        #6D28D9
+    );
+}
+
+/* USB-C Hub - Yellow and Purple Gradient */
+
+.hub-visual {
+    background: linear-gradient(
+        120deg,
+        #FBBF24,
+        #C084FC,
+        #7E22CE
+    );
+}
+
+/* Laptop Stand - Blue and Purple Gradient */
+
+.stand-visual {
+    background: linear-gradient(
+        120deg,
+        #A5B4FC,
+        #6366A8,
+        #21104F
+    );
+}
+
+
+/* ========================================
+   15. RESPONSIVE DESIGN
+======================================== */
+
+@media screen and (max-width: 768px) {
+
+    .hero-header {
+        min-height: 300px;
+        padding: 40px 15px;
+    }
+
+    .hero-header h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero-header p {
+        font-size: 1rem;
+    }
+
+    .hero-illustration {
+        max-width: 280px;
+        height: 180px;
+        margin-top: 30px;
+    }
+
+    .product-section {
+        padding-top: 35px;
+        padding-bottom: 35px;
+    }
+
+    .contact-section {
+        padding: 25px 18px;
+    }
+
+    .product-image {
+        height: 180px;
+    }
+
+    .product-visual {
+        height: 180px;
+    }
+
+}
+
+
+/* ========================================
+   16. RESPONSIVE NAVIGATION
+======================================== */
+
+@media screen and (min-width: 992px) {
+
+    .navbar-collapse {
+        display: flex !important;
+        visibility: visible !important;
+    }
+
+}
+
+@media screen and (max-width: 991px) {
+
+    .navbar-collapse {
+        background-color: var(--navbar-color);
+        padding: 10px;
+    }
+
+    .navbar-nav {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navbar-nav .nav-link {
+        width: 100%;
+    }
+
+}
